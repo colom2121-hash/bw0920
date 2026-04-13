@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEYOND WORLD — 10ml Professional Aesthetics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:   #07070a;
+  --bg2:  #0d0c0f;
+  --bg3:  #121116;
+  --bg4:  #181620;
+  --gold: #c9a96e;
+  --glt:  #dfc49a;
+  --gdk:  #9e7d4a;
+  --glow: rgba(201,169,110,0.12);
+  --txt:  #ede8db;
+  --tm:   #7a705e;
+  --td:   #3c3830;
+  --brd:  rgba(201,169,110,0.18);
+  --bd:   rgba(255,255,255,0.05);
+  --bm:   rgba(255,255,255,0.09);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.7;overflow-x:hidden}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--gdk)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:0 64px;height:70px;background:rgba(7,7,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--bd);transition:border-color .4s}
+nav.sc{border-bottom-color:var(--brd)}
+.nl{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.nl span{color:var(--txt);font-weight:300}
+.nm{display:flex;gap:36px;list-style:none}
+.nm a{color:var(--tm);text-decoration:none;font-size:11px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;transition:color .25s}
+.nm a:hover{color:var(--gold)}
+.nc{border:1px solid var(--brd);color:var(--gold)!important;padding:8px 22px;transition:background .25s,color .25s!important}
+.nc:hover{background:var(--gold)!important;color:var(--bg)!important}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;padding:130px 64px 100px;position:relative;overflow:hidden}
+.hgb{position:absolute;inset:0;background-image:linear-gradient(rgba(201,169,110,.034) 1px,transparent 1px),linear-gradient(90deg,rgba(201,169,110,.034) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse 75% 75% at 55% 55%,black,transparent)}
+.hgl{position:absolute;right:-80px;top:50%;transform:translateY(-50%);width:680px;height:680px;background:radial-gradient(circle,rgba(201,169,110,.07) 0%,transparent 65%)}
+.hc{position:relative;z-index:1;max-width:700px}
+.ey{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--brd);padding:6px 18px;margin-bottom:36px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.dp{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pu 2.2s infinite}
+@keyframes pu{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.7)}}
+.hc h1{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,6.5vw,88px);font-weight:300;line-height:1.06;letter-spacing:-.02em;color:var(--txt);margin-bottom:28px}
+.hc h1 em{font-style:italic;color:var(--gold)}
+.hs{font-size:16px;color:var(--tm);max-width:480px;margin-bottom:52px;line-height:1.9;font-weight:300}
+.hctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:80px}
+.bg{background:var(--gold);color:var(--bg);padding:13px 38px;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-block;transition:background .25s,transform .2s}
+.bg:hover{background:var(--glt);transform:translateY(-2px)}
+.bl{border:1px solid var(--bm);color:var(--tm);padding:13px 38px;font-size:11px;font-weight:300;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:inline-block;transition:border-color .25s,color .25s}
+.bl:hover{border-color:var(--gold);color:var(--gold)}
+.hst{display:flex;gap:60px;padding-top:40px;border-top:1px solid var(--bd)}
+.sn{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:300;color:var(--gold);line-height:1}
+.sl{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--tm);margin-top:6px}
+
+/* MARQUEE */
+.mw{overflow:hidden;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding:18px 0;background:var(--bg2)}
+.mt{display:flex;width:max-content;animation:mq 28s linear infinite}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mi{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--td);padding:0 40px;white-space:nowrap}
+.ms{color:var(--gold)}
+
+/* SECTIONS */
+section{padding:120px 64px}
+.slb{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;display:flex;align-items:center;gap:14px}
+.slb::before{content:'';width:30px;height:1px;background:var(--gold)}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,4vw,58px);font-weight:300;line-height:1.1;letter-spacing:-.01em;color:var(--txt);margin-bottom:24px}
+h2 em{font-style:italic;color:var(--gold)}
+.sl2{font-size:15px;color:var(--tm);line-height:1.9;max-width:540px}
+
+/* WHY */
+#why{background:var(--bg2)}
+.wg{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:start}
+.wi{padding:28px 0;border-bottom:1px solid var(--bd);display:grid;grid-template-columns:52px 1fr;gap:20px;align-items:start;transition:padding-left .3s}
+.wi:first-child{border-top:1px solid var(--bd)}
+.wi:hover{padding-left:6px}
+.wn{font-family:'DM Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:.08em;padding-top:3px}
+.wb h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--txt);margin-bottom:8px}
+.wb p{font-size:13px;color:var(--tm);line-height:1.85}
+
+/* PRODUCTS */
+#products{background:var(--bg)}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px;flex-wrap:wrap;gap:24px}
+.ph h2{margin-bottom:0}
+.pf{display:flex;gap:8px}
+.fb{padding:7px 18px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:none;border:1px solid var(--bd);color:var(--tm);cursor:pointer;font-family:'DM Sans',sans-serif;transition:all .25s}
+.fb:hover,.fb.active{border-color:var(--gold);color:var(--gold)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.pc{background:var(--bg3);padding:44px 36px;border:1px solid var(--bd);position:relative;overflow:hidden;transition:background .35s,border-color .35s;cursor:default}
+.pc::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent 0%,var(--gold) 50%,transparent 100%);transform:scaleX(0);transition:transform .4s ease}
+.pc:hover{background:var(--bg4);border-color:var(--brd)}
+.pc:hover::after{transform:scaleX(1)}
+.pc.ft{border-color:rgba(201,169,110,.28);background:linear-gradient(145deg,#181520 0%,#111018 100%)}
+.pc.ft::after{transform:scaleX(1);opacity:.6}
+.pb{display:inline-block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);border:1px solid var(--brd);padding:4px 10px;margin-bottom:28px}
+.pb.nw{background:var(--glow)}
+.pno{font-family:'DM Mono',monospace;font-size:11px;color:var(--td);margin-bottom:10px;letter-spacing:.08em}
+.pn{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:400;color:var(--txt);letter-spacing:.05em;margin-bottom:6px}
+.pv{font-family:'DM Mono',monospace;font-size:12px;color:var(--gold);margin-bottom:20px;letter-spacing:.06em}
+.pd{font-size:13px;color:var(--tm);line-height:1.9;margin-bottom:28px;padding-bottom:28px;border-bottom:1px solid var(--bd)}
+.ps{list-style:none;margin-bottom:32px}
+.ps li{display:flex;justify-content:space-between;font-size:12px;color:var(--td);padding:7px 0;border-bottom:1px solid var(--bd)}
+.ps li span{color:var(--tm)}
+.plk{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:gap .25s}
+.plk:hover{gap:14px}
+
+/* FORMAT */
+#format{background:var(--bg2);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.fvi{display:flex;gap:32px;align-items:flex-end;justify-content:center}
+.swp{display:flex;flex-direction:column;align-items:center;gap:12px}
+.syr{width:28px;border:1px solid;position:relative;border-radius:2px 2px 0 0}
+.s1{height:70px;width:18px;border-color:rgba(255,255,255,.1);background:rgba(255,255,255,.04)}
+.s10{height:200px;width:38px;border-color:rgba(201,169,110,.4);background:rgba(201,169,110,.07);border-radius:4px 4px 0 0}
+.s10::before{content:'10 ml';position:absolute;top:12px;left:50%;transform:translateX(-50%);font-family:'DM Mono',monospace;font-size:9px;color:var(--gold);white-space:nowrap;letter-spacing:.06em}
+.s10::after{content:'';position:absolute;bottom:0;left:0;right:0;height:45%;background:linear-gradient(to top,rgba(201,169,110,.15),transparent)}
+.sylb{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--td)}
+.vsl{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:300;color:var(--td);align-self:center;padding-bottom:50px}
+.fp{display:flex;flex-direction:column;gap:0;margin-top:40px}
+.fpt{display:flex;align-items:flex-start;gap:18px;padding:22px 0;border-bottom:1px solid var(--bd)}
+.fpt:first-child{border-top:1px solid var(--bd)}
+.fi{width:38px;height:38px;border:1px solid var(--brd);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;color:var(--gold)}
+.fph h4{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:500;color:var(--txt);margin-bottom:4px}
+.fph p{font-size:13px;color:var(--tm);line-height:1.8}
+
+/* MARKETS */
+#markets{background:var(--bg)}
+.mg{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px}
+.mc{padding:40px 32px;border:1px solid var(--bd);background:var(--bg3);transition:background .3s,border-color .3s}
+.mc:hover{background:var(--bg4);border-color:var(--brd)}
+.mfl{font-size:32px;margin-bottom:20px;display:block;line-height:1}
+.mn{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;color:var(--txt);margin-bottom:8px}
+.md{font-size:13px;color:var(--tm);line-height:1.85}
+.mt2{display:inline-block;margin-top:20px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--gdk);border:1px solid rgba(201,169,110,.18);padding:4px 10px}
+
+/* CERTS */
+#certs{background:var(--bg2);border-top:1px solid var(--bd)}
+.cr{display:flex;gap:48px;margin-top:52px;flex-wrap:wrap}
+.ci{display:flex;align-items:center;gap:16px;padding:20px 32px;border:1px solid var(--bd);background:var(--bg3);flex:1;min-width:180px}
+.cn{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;color:var(--gold)}
+.cx{font-size:11px;color:var(--tm);letter-spacing:.04em;margin-top:2px}
+.cion{width:44px;height:44px;border:1px solid var(--brd);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+
+/* CONTACT */
+#contact{background:var(--bg)}
+.cog{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:start}
+.cm{margin-top:48px;display:flex;flex-direction:column;gap:0}
+.cr2{display:flex;gap:24px;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--bd)}
+.cr2:first-child{border-top:1px solid var(--bd)}
+.ck{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--td);width:80px;flex-shrink:0;padding-top:2px}
+.cv{font-size:14px;color:var(--tm);line-height:1.7}
+.cv a{color:var(--gold);text-decoration:none}
+.cv a:hover{text-decoration:underline}
+.cf{display:flex;flex-direction:column;gap:16px}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg2{display:flex;flex-direction:column;gap:6px}
+.fg2 label{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--td)}
+.fg2 input,.fg2 select,.fg2 textarea{background:var(--bg3);border:1px solid var(--bd);color:var(--txt);padding:12px 16px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:300;outline:none;transition:border-color .25s;resize:vertical;appearance:none;-webkit-appearance:none}
+.fg2 input:focus,.fg2 select:focus,.fg2 textarea:focus{border-color:var(--gold)}
+.fg2 input::placeholder,.fg2 textarea::placeholder{color:var(--td)}
+.fg2 select option{background:var(--bg3);color:var(--txt)}
+.fsb{background:var(--gold);color:var(--bg);padding:14px 36px;border:none;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;align-self:flex-start;transition:background .25s,transform .2s}
+.fsb:hover{background:var(--glt);transform:translateY(-2px)}
+
+/* FOOTER */
+footer{background:var(--bg2);border-top:1px solid var(--bd);padding:60px 64px 40px}
+.fto{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:56px;flex-wrap:wrap;gap:40px}
+.flo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;display:block;margin-bottom:12px}
+.flo span{color:var(--txt);font-weight:300}
+.ftag{font-size:12px;color:var(--td);letter-spacing:.1em;max-width:260px;line-height:1.7}
+.fng h4{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--td);margin-bottom:16px}
+.fng ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.fng a{font-size:13px;color:var(--tm);text-decoration:none;transition:color .25s}
+.fng a:hover{color:var(--gold)}
+.fbo{display:flex;justify-content:space-between;align-items:center;padding-top:32px;border-top:1px solid var(--bd);flex-wrap:wrap;gap:16px}
+.fcp{font-size:11px;color:var(--td);letter-spacing:.06em}
+.fle{display:flex;gap:28px}
+.fle a{font-size:11px;color:var(--td);text-decoration:none;transition:color .25s}
+.fle a:hover{color:var(--gold)}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.vs{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  nav,section,#hero,footer{padding-left:32px;padding-right:32px}
+  .wg,.fg,.cog{grid-template-columns:1fr;gap:56px}
+  .pg{grid-template-columns:repeat(2,1fr)}
+  .mg{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .pg,.mg,.fr2{grid-template-columns:1fr}
+  .nm{display:none}
+  .cr,.fto{flex-direction:column}
+  .hst{flex-wrap:wrap;gap:32px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nb">
+  <a href="#" class="nl">Beyond<span>World</span></a>
+  <ul class="nm">
+    <li><a href="#why">Why 10ml</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#markets">Markets</a></li>
+    <li><a href="#contact" class="nc">Inquire</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hgb"></div>
+  <div class="hgl"></div>
+  <div class="hc">
+    <div class="ey"><span class="dp"></span>Korean Medical Aesthetics — Professional Grade</div>
+    <h1>The clinic format<br>that <em>changes</em><br>everything.</h1>
+    <p class="hs">BEYOND WORLD delivers premium Korean HA dermal fillers and skin boosters in the 10 ml professional format — engineered for high-volume clinics, distributors, and export partners who demand more from every vial.</p>
+    <div class="hctas">
+      <a href="#products" class="bg">Explore Products</a>
+      <a href="#contact" class="bl">Request Catalog</a>
+    </div>
+    <div class="hst">
+      <div><div class="sn">10<em style="font-size:22px;vertical-align:middle;color:var(--gdk);margin-left:2px">ml</em></div><div class="sl">Pro Clinic Format</div></div>
+      <div><div class="sn">10+</div><div class="sl">Years Expertise</div></div>
+      <div><div class="sn">30+</div><div class="sl">Export Countries</div></div>
+      <div><div class="sn">ISO</div><div class="sl">GMP Certified</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="mw">
+  <div class="mt">
+    <span class="mi">GROA Dermal Filler</span><span class="mi ms">✦</span><span class="mi">BELLUS Skin Booster</span><span class="mi ms">✦</span><span class="mi">VERSUS Filler</span><span class="mi ms">✦</span><span class="mi">PDRN Therapy</span><span class="mi ms">✦</span><span class="mi">Lipolysis Solution</span><span class="mi ms">✦</span><span class="mi">Korean GMP Manufacturing</span><span class="mi ms">✦</span><span class="mi">Global Export</span><span class="mi ms">✦</span>
+    <span class="mi">GROA Dermal Filler</span><span class="mi ms">✦</span><span class="mi">BELLUS Skin Booster</span><span class="mi ms">✦</span><span class="mi">VERSUS Filler</span><span class="mi ms">✦</span><span class="mi">PDRN Therapy</span><span class="mi ms">✦</span><span class="mi">Lipolysis Solution</span><span class="mi ms">✦</span><span class="mi">Korean GMP Manufacturing</span><span class="mi ms">✦</span><span class="mi">Global Export</span><span class="mi ms">✦</span>
+  </div>
+</div>
+
+<!-- WHY 10ML -->
+<section id="why">
+  <div class="wg">
+    <div class="rv">
+      <div class="slb">The Format Advantage</div>
+      <h2>Why <em>10 ml</em> is<br>the new standard.</h2>
+      <p class="sl2" style="margin-top:20px">Most clinics waste up to 30% of product through single-use 1 ml vials. The 10 ml professional format was designed to eliminate that waste, lower cost-per-treatment, and streamline high-volume workflows.</p>
+    </div>
+    <div class="rv" style="transition-delay:.12s">
+      <div class="wi"><div class="wn">01</div><div class="wb"><h3>Lower Cost Per Treatment</h3><p>Up to 40% reduction in per-session product cost versus equivalent 1 ml packs. A direct impact on your clinic's bottom line from day one.</p></div></div>
+      <div class="wi"><div class="wn">02</div><div class="wb"><h3>Zero Waste, Maximum Yield</h3><p>Draw exactly what you need. No discarded residue from individual syringes. Ideal for touch-up protocols and multi-zone sessions in a single appointment.</p></div></div>
+      <div class="wi"><div class="wn">03</div><div class="wb"><h3>Streamlined Inventory</h3><p>One 10 ml vial replaces ten 1 ml units. Fewer SKUs to stock, track, and reorder. Distributor-preferred format for warehouse efficiency.</p></div></div>
+      <div class="wi"><div class="wn">04</div><div class="wb"><h3>Consistent Lot Quality</h3><p>Every draw in a session comes from the same production lot, ensuring uniform rheology and predictable clinical outcomes throughout.</p></div></div>
+      <div class="wi"><div class="wn">05</div><div class="wb"><h3>Competitive Wholesale Pricing</h3><p>Volume-friendly MOQs with dedicated export support from our Seongnam headquarters. Designed for distributors and regional importers.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="ph">
+    <div><div class="slb">Product Range</div><h2>All products.<br><em>Professional format.</em></h2></div>
+    <div class="pf">
+      <button class="fb active" onclick="fp('all',this)">All</button>
+      <button class="fb" onclick="fp('filler',this)">Fillers</button>
+      <button class="fb" onclick="fp('booster',this)">Boosters</button>
+      <button class="fb" onclick="fp('therapy',this)">Therapy</button>
+    </div>
+  </div>
+  <div class="pg" id="pg">
+
+    <div class="pc rv" data-cat="filler">
+      <div class="pb">Dermal Filler</div>
+      <div class="pno">BW-F01</div>
+      <div class="pn">GROA</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Flagship monophasic BDDE cross-linked HA filler. Smooth, homogeneous gel texture engineered for natural volume restoration, nasolabial correction, and mid-face contouring.</p>
+      <ul class="ps"><li>HA Concentration <span>24 mg/ml</span></li><li>Cross-linking <span>BDDE</span></li><li>Particle Size <span>Monophasic smooth</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc ft rv" data-cat="filler" style="transition-delay:.08s">
+      <div class="pb nw">Filler — High Density</div>
+      <div class="pno">BW-F02</div>
+      <div class="pn">GROA Hard</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Maximum projection filler for deep structural support. Elevated cohesivity and G-prime for jawline definition, chin augmentation, and advanced scaffolding in high-movement zones.</p>
+      <ul class="ps"><li>HA Concentration <span>26 mg/ml</span></li><li>Cross-linking <span>High-density BDDE</span></li><li>Indication <span>Deep / structural</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="filler" style="transition-delay:.16s">
+      <div class="pb">Filler — Fine</div>
+      <div class="pno">BW-F03</div>
+      <div class="pn">GROA Soft</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Micro-fine gel formulation for superficial lines, periorbital area, lip definition, and delicate zones where low G-prime and high spreadability are clinically essential.</p>
+      <ul class="ps"><li>HA Concentration <span>20 mg/ml</span></li><li>Cross-linking <span>Low-density BDDE</span></li><li>Indication <span>Superficial / fine lines</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="filler" style="transition-delay:.06s">
+      <div class="pb">Premium Filler</div>
+      <div class="pno">BW-F04</div>
+      <div class="pn">BELLUS</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Cohesive polydensified matrix HA for complex facial remodeling. Superior longevity and tissue integration for patients seeking refined, longer-lasting aesthetic results.</p>
+      <ul class="ps"><li>HA Concentration <span>25 mg/ml</span></li><li>Technology <span>CPM cross-linking</span></li><li>Duration <span>12–18 months</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="filler" style="transition-delay:.1s">
+      <div class="pb">Biphasic Filler</div>
+      <div class="pno">BW-F05</div>
+      <div class="pn">VERSUS</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Biphasic HA architecture delivering immediate volume and progressive tissue hydration. The dual-phase formula adapts to tissue dynamics for a natural, mobile result.</p>
+      <ul class="ps"><li>HA Concentration <span>22 mg/ml</span></li><li>Technology <span>Biphasic matrix</span></li><li>Indication <span>Mid / deep dermis</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc ft rv" data-cat="booster" style="transition-delay:.14s">
+      <div class="pb nw">Skin Booster — Flagship</div>
+      <div class="pno">BW-SB01</div>
+      <div class="pn">BELLUS Booster</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Non-cross-linked free HA for deep bio-revitalization. Exceptional hydration cascade, elastin stimulation, and luminosity improvement after the standard 3-session protocol.</p>
+      <ul class="ps"><li>HA Type <span>Non-cross-linked</span></li><li>Concentration <span>18 mg/ml</span></li><li>Protocol <span>3 sessions / 4 weeks</span></li><li>Technique <span>Micro-papule / linear</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="filler" style="transition-delay:.12s">
+      <div class="pb">Dermal Filler — Mid</div>
+      <div class="pno">BW-F06</div>
+      <div class="pn">GROA Mid</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Balanced-density intermediate filler bridging fine-line correction and structural support. The most versatile product in the GROA line — suited for 80% of standard clinic indications.</p>
+      <ul class="ps"><li>HA Concentration <span>22 mg/ml</span></li><li>Cross-linking <span>Mid-density BDDE</span></li><li>Indication <span>Mid dermis / versatile</span></li><li>Lidocaine <span>0.3%</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="therapy" style="transition-delay:.08s">
+      <div class="pb">PDRN Therapy</div>
+      <div class="pno">BW-P01</div>
+      <div class="pn">BW PDRN</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Polydeoxyribonucleotide complex for cellular regeneration, scar remodeling, and post-inflammatory recovery. Salmon-derived, ultra-purified, GMP-certified pharmaceutical grade.</p>
+      <ul class="ps"><li>PDRN Concentration <span>8 mg/ml</span></li><li>Source <span>Salmon sperm DNA</span></li><li>Purity <span>Pharmaceutical grade</span></li><li>Indication <span>Repair / regeneration</span></li><li>Shelf Life <span>36 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+    <div class="pc rv" data-cat="therapy" style="transition-delay:.14s">
+      <div class="pb">Lipolysis Solution</div>
+      <div class="pno">BW-L01</div>
+      <div class="pn">BW Lipo</div>
+      <div class="pv">10 ml / vial</div>
+      <p class="pd">Phosphatidylcholine-based lipolytic solution for submental fat, localized body contouring, and anti-adhesion applications in post-surgical and aesthetic indications.</p>
+      <ul class="ps"><li>Active <span>PPC + Deoxycholate</span></li><li>Concentration <span>5 mg/ml PPC</span></li><li>Indication <span>Fat dissolving / body</span></li><li>pH <span>7.4 physiological</span></li><li>Shelf Life <span>24 months</span></li></ul>
+      <a href="#contact" class="plk">Request TDS →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FORMAT VISUAL -->
+<section id="format">
+  <div class="fg">
+    <div class="rv" style="display:flex;flex-direction:column;gap:48px">
+      <div>
+        <div class="slb">Visual Comparison</div>
+        <h2>One vial.<br><em>Ten treatments.</em></h2>
+        <p class="sl2" style="margin-top:16px">The 10 ml vial replaces ten individual 1 ml syringes while delivering identical product quality — with better cost economics, zero inter-unit variability, and dramatically simpler inventory.</p>
+      </div>
+      <div class="fvi">
+        <div class="swp">
+          <div style="display:flex;gap:5px;flex-wrap:wrap;max-width:120px;justify-content:center">
+            <div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div>
+            <div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div><div class="syr s1"></div>
+          </div>
+          <div class="sylb">10 × 1 ml units</div>
+        </div>
+        <div class="vsl">=</div>
+        <div class="swp">
+          <div class="syr s10"></div>
+          <div class="sylb" style="color:var(--gold)">1 × 10 ml vial</div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" style="transition-delay:.1s">
+      <div class="slb" style="margin-bottom:8px">Key Benefits</div>
+      <div class="fp">
+        <div class="fpt"><div class="fi">⟳</div><div class="fph"><h4>Reusability Across Sessions</h4><p>Sterile multi-draw vial with aseptic technique. One unit serves a full multi-zone session or staged visits within the clinic's protocol window.</p></div></div>
+        <div class="fpt"><div class="fi">◈</div><div class="fph"><h4>Consistent Lot Integrity</h4><p>Every draw from a single production batch. Eliminates inter-vial gel variability — critical for multi-zone treatments where uniform texture is clinically essential.</p></div></div>
+        <div class="fpt"><div class="fi">↓</div><div class="fph"><h4>Reduced Packaging Waste</h4><p>One box, one vial vs. ten syringe kits. Dramatically lower packaging materials — important for sustainability-focused clinic procurement policies.</p></div></div>
+        <div class="fpt"><div class="fi">◎</div><div class="fph"><h4>Distributor Economics</h4><p>10 ml format enables distributor-tier pricing per ml. Lower landed cost per treatment unit. Higher margin per session versus equivalent 1 ml product stacking.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETS -->
+<section id="markets">
+  <div class="slb rv">Export Markets</div>
+  <h2 class="rv" style="transition-delay:.06s">Global reach.<br><em>Regional expertise.</em></h2>
+  <div class="mg rv" style="transition-delay:.12s">
+    <div class="mc"><span class="mfl">🇷🇺</span><div class="mn">Russia &amp; CIS</div><p class="md">Established distribution network across Russia and key CIS markets. Deep understanding of regional regulatory requirements and dermatological preferences for structural fillers and boosters.</p><span class="mt2">Active Partner Network</span></div>
+    <div class="mc"><span class="mfl">🇦🇪</span><div class="mn">Middle East</div><p class="md">Serving clinics and distributors across UAE, Saudi Arabia, and neighboring Gulf markets. Skin booster demand in the region aligns perfectly with our BELLUS 10 ml format strategy.</p><span class="mt2">Active Partner Network</span></div>
+    <div class="mc"><span class="mfl">🇪🇺</span><div class="mn">Europe</div><p class="md">CE-pathway products for the European aesthetics market. Targeting aesthetic dermatology clinics, medical spas, and regional distributors in Western and Eastern Europe.</p><span class="mt2">Expanding</span></div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs">
+  <div class="slb rv">Quality Assurance</div>
+  <h2 class="rv" style="transition-delay:.06s">Certified at every<br><em>step of production.</em></h2>
+  <div class="cr rv" style="transition-delay:.12s">
+    <div class="ci"><div class="cion">⊕</div><div><div class="cn">KFDA</div><div class="cx">Korean Food &amp; Drug Administration</div></div></div>
+    <div class="ci"><div class="cion">◎</div><div><div class="cn">ISO 13485</div><div class="cx">Medical Device Quality Management</div></div></div>
+    <div class="ci"><div class="cion">⊞</div><div><div class="cn">GMP</div><div class="cx">Good Manufacturing Practice Certified</div></div></div>
+    <div class="ci"><div class="cion">◉</div><div><div class="cn">CE Mark</div><div class="cx">European Conformity Pathway</div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="cog">
+    <div class="rv">
+      <div class="slb">Get in Touch</div>
+      <h2>Ready to source<br>the <em>10 ml</em> difference?</h2>
+      <p class="sl2" style="margin-top:20px">Whether you're a distributor, clinic group, or regional importer — reach our export team directly. We respond within one business day.</p>
+      <div class="cm">
+        <div class="cr2"><div class="ck">Company</div><div class="cv">BEYOND WORLD Co., Ltd.</div></div>
+        <div class="cr2"><div class="ck">Address</div><div class="cv">Urim Lions Valley 2, Bldg A #1803<br>14 Sagimakgol-ro 45beon-gil, Jungwon-gu<br>Seongnam-si, Gyeonggi-do, Korea 13209</div></div>
+        <div class="cr2"><div class="ck">Phone</div><div class="cv"><a href="tel:+827088380702">+82 70 8838 0702</a></div></div>
+        <div class="cr2"><div class="ck">Email</div><div class="cv"><a href="mailto:info@beyondworld.co.kr">info@beyondworld.co.kr</a></div></div>
+        <div class="cr2"><div class="ck">Web</div><div class="cv"><a href="https://www.beyondworld.co.kr" target="_blank">www.beyondworld.co.kr</a></div></div>
+      </div>
+    </div>
+    <div class="rv" style="transition-delay:.1s">
+      <form class="cf" onsubmit="sf(event)">
+        <div class="fr2">
+          <div class="fg2"><label>First Name</label><input type="text" placeholder="e.g. Laura" required></div>
+          <div class="fg2"><label>Last Name</label><input type="text" placeholder="e.g. Pipitone" required></div>
+        </div>
+        <div class="fg2"><label>Company / Clinic</label><input type="text" placeholder="Your organization name"></div>
+        <div class="fg2"><label>Email Address</label><input type="email" placeholder="you@yourcompany.com" required></div>
+        <div class="fr2">
+          <div class="fg2"><label>Country</label><input type="text" placeholder="e.g. Russia, UAE, Germany"></div>
+          <div class="fg2"><label>Inquiry Type</label>
+            <select>
+              <option value="">Select…</option>
+              <option>Distribution Partnership</option>
+              <option>Product Catalog Request</option>
+              <option>Sample Request</option>
+              <option>Pricing &amp; MOQ</option>
+              <option>Regulatory / Certificates</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg2"><label>Message</label><textarea rows="5" placeholder="Tell us about your market, volume requirements, or specific product questions…"></textarea></div>
+        <button type="submit" class="fsb">Send Inquiry →</button>
+        <p id="fm" style="font-size:12px;color:var(--gold);margin-top:8px;display:none">✓ Sent. Our export team will reply within 24 hours.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fto">
+    <div>
+      <a href="#" class="flo">Beyond<span>World</span></a>
+      <p class="ftag">Korean medical aesthetics in the professional 10 ml format — for ambitious clinics and distributors worldwide.</p>
+    </div>
+    <div class="fng"><h4>Products</h4><ul><li><a href="#products">GROA Filler Line</a></li><li><a href="#products">BELLUS Premium</a></li><li><a href="#products">VERSUS Filler</a></li><li><a href="#products">BELLUS Skin Booster</a></li><li><a href="#products">PDRN Therapy</a></li><li><a href="#products">Lipolysis</a></li></ul></div>
+    <div class="fng"><h4>Company</h4><ul><li><a href="https://www.beyondworld.co.kr/company-overview.asp" target="_blank">About Us</a></li><li><a href="https://www.beyondworld.co.kr/certification.asp" target="_blank">Certifications</a></li><li><a href="https://www.beyondworld.co.kr/online-courses.asp" target="_blank">Online Courses</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="fng"><h4>Markets</h4><ul><li><a href="#markets">Russia &amp; CIS</a></li><li><a href="#markets">Middle East</a></li><li><a href="#markets">Europe</a></li></ul></div>
+  </div>
+  <div class="fbo">
+    <div class="fcp">© 2025 Beyond World Co., Ltd. — Seongnam, Republic of Korea</div>
+    <div class="fle"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="mailto:info@beyondworld.co.kr">info@beyondworld.co.kr</a></div>
+  </div>
+</footer>
+
+<script>
+const nb = document.getElementById('nb');
+window.addEventListener('scroll', () => nb.classList.toggle('sc', scrollY > 40));
+const ro = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting) e.target.classList.add('vs'); }), {threshold:.12});
+document.querySelectorAll('.rv').forEach(el => ro.observe(el));
+function fp(cat, btn) {
+  document.querySelectorAll('.fb').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pc').forEach(c => { c.style.display = cat === 'all' || c.dataset.cat === cat ? 'block' : 'none'; });
+}
+function sf(e) {
+  e.preventDefault();
+  const m = document.getElementById('fm');
+  m.style.display = 'block';
+  const b = e.target.querySelector('.fsb');
+  b.textContent = 'Sent ✓'; b.style.background = 'var(--gdk)';
+}
+</script>
+</body>
+</html>
